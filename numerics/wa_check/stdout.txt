@@ -1,0 +1,7 @@
+exact shape completed [1, 1, 1] samples 1
+exact shape completed [2, 1, 2] samples 1
+exact shape completed [2, 3, 1] samples 2
+exact shape completed [3, 2, 2] samples 1
+exact shape completed [2, 2, 2, 2] samples 3
+PASS: 120 exact rational network cases; all-layer PSD, unbiasedness and exact recursions.
+PASS: 600 shape checks; scalar anchors; exact dynamic-absmax counterexample.

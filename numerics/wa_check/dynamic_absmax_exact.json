@@ -1,0 +1,96 @@
+{
+  "kind": "outside-assumption counterexample, unbiased stochastic per-token absmax",
+  "X1": [
+    [
+      "1"
+    ],
+    [
+      "1"
+    ]
+  ],
+  "W1": [
+    [
+      "1",
+      "0"
+    ],
+    [
+      "-2",
+      "5/2"
+    ]
+  ],
+  "W2": [
+    [
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "1"
+    ]
+  ],
+  "alpha": [
+    "1",
+    "0"
+  ],
+  "weight_noise": "zero",
+  "N1": "(+/-1/10,0)^T with probabilities 1/2; independent fresh sign",
+  "N2": "For 0<=b<=a, Q(a,b)=(a,a) with probability b/a, else (a,0). Noise=Q(y)-y.",
+  "N3": "zero",
+  "V1_star": [
+    [
+      "0",
+      "1"
+    ],
+    [
+      "0",
+      "1/2"
+    ]
+  ],
+  "base_C": [
+    [
+      "1/100",
+      "-1/50"
+    ],
+    [
+      "-1/50",
+      "23/100"
+    ]
+  ],
+  "joint_C": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1/4"
+    ]
+  ],
+  "expected_activation_noise_cov": {
+    "base": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "19/100"
+      ]
+    ],
+    "joint": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1/4"
+      ]
+    ]
+  },
+  "base_MSE": "6/25",
+  "joint_MSE": "1/4",
+  "gap_determinant": "-3/5000",
+  "gap_trace": "-1/100",
+  "crosscheck": "Both schemes are exactly unbiased. Shared deterministic activation covariance is the failed assumption."
+}

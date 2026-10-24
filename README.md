@@ -30,6 +30,8 @@ Generated figure sources appear in `reproduced_figures/`. They use pgfplots and 
 |---|---|
 | `numerics/` | Self-contained figure reproduction, original Python/NumPy simulation implementations, final saved results |
 | `numerics/saved_witnesses/` | Three frozen inputs, exact rational risk/interval certificates, deterministic replay |
+| `numerics/ridge/` | Exact certificates that ridge damping can increase the mean-square output error (supplement, damping section) |
+| `numerics/wa_check/` | Exact enumeration check of the quantized-input theorem and the dynamic-scaling counterexample |
 | `diagnostics/` | Saved per-layer measurements and portable layer-diagnostic runner; model/data assets must be acquired separately |
 | `experiments/llm8b/` | Frozen 8B runners, configurations, raw numeric records, data/checkpoint fingerprints and offline checks |
 | `lean/` | 110 Lean files, including 96 scientific modules; pinned dependencies, controls, scope map and historical build receipt |

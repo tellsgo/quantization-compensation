@@ -1,0 +1,33 @@
+{
+  "kind": "undefined ordinary inverse, not a counterexample to repaired theorem",
+  "Zbar": [
+    [
+      "1"
+    ],
+    [
+      "0"
+    ]
+  ],
+  "K": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "S": [
+    [
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "rank": 1,
+  "required_fix": "assume S positive definite or use Moore-Penrose inverse"
+}
