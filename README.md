@@ -24,6 +24,8 @@ The 8B validation also checks the later [reuse/fresh selection experiment](exper
 
 Generated figure sources appear in `reproduced_figures/`. They use pgfplots and the paper's macros and labels; include them in the manuscript to render them.
 
+The magazine companion article ("Regenerative Layers", IEEE Wireless Communications) is covered by `python numerics/wcm_magazine.py` (standard library only): it recomputes every plotted value of its Figs. 2 to 4 and every cell of its Table II from the saved results in this repository and compares each with the printed value. Its Fig. 1 and Table I contain no data.
+
 ## Contents and scope
 
 | Directory | What it provides |
